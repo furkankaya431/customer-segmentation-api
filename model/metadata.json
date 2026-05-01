@@ -1,0 +1,9 @@
+{
+  "active_version": 1,
+  "active_model_file": "model_v1.pkl",
+  "trained_at": "2026-05-01T17:59:22.908639+00:00",
+  "metrics": {
+    "inertia": 30.74620612246393,
+    "silhouette_score": 0.65562840877496
+  }
+}
